@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A product catalog of custom helmets, masks, props, and armor. Message for pricing and availability.">
+    <meta property="og:title" content="Galavera Catalog">
+    <meta property="og:description" content="Custom helmets, masks, props, and armor. Message for pricing and availability.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/redhood-2026.webp">
+    <title>Galavera Catalog</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Galavera Catalog home">
+        <span class="brand-mark">G</span>
+        <span>Galavera Catalog</span>
+      </a>
+      <nav aria-label="Catalog sections">
+        <a href="#catalog">Catalog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Custom masks, helmets, props, and armor</p>
+          <h1 id="page-title">Browse the current catalog.</h1>
+          <p class="hero-text">
+            No public prices here. Pick the item you like and message me for price,
+            availability, and order details.
+          </p>
+          <a class="primary-action" href="#catalog">View products</a>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/redhood-2026.webp" alt="">
+        </div>
+      </section>
+
+      <section class="toolbar" aria-label="Catalog tools">
+        <label class="search-box">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Search products">
+        </label>
+        <div class="filters" aria-label="Filter products">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="Masks">Masks</button>
+          <button class="filter-button" type="button" data-filter="Props">Props</button>
+          <button class="filter-button" type="button" data-filter="Armor">Armor</button>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="catalog" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <p class="eyebrow">Message for price</p>
+          <h2 id="catalog-title">Products</h2>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>No products match that search.</p>
+      </section>
+
+      <section class="contact-panel" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Ready to ask?</p>
+          <h2 id="contact-title">Message for pricing and availability.</h2>
+          <p>
+            Send the product name, quantity, and any customization notes. I will reply
+            with pricing and next steps.
+          </p>
+        </div>
+        <a class="secondary-action" id="contactLink" href="#" aria-disabled="true">Add contact link</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>Galavera Catalog</p>
+      <p>No prices shown. Message for current pricing.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
