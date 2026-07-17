@@ -4,12 +4,9 @@ Static product catalog for GitHub Pages.
 
 ## Update contact link
 
-Open `script.js` and set `contactUrl` to your preferred contact link.
+The catalog is set up for:
 
-Examples:
+- Text / iMessage: 203-543-8803
+- Email: galindmichael@yahoo.com
 
-- WhatsApp: `https://wa.me/15551234567`
-- Instagram: `https://instagram.com/yourhandle`
-- Email: `mailto:you@example.com`
-
-Products do not show prices. Each product card sends visitors to the contact section until a contact link is added.
+Products do not show prices. Each product card opens a text message draft asking for pricing and availability.

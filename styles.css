@@ -329,6 +329,13 @@ footer,
   line-height: 1.55;
 }
 
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
 .secondary-action {
   border: 1px solid var(--red);
   color: var(--text);
@@ -336,11 +343,9 @@ footer,
   white-space: nowrap;
 }
 
-.secondary-action[aria-disabled="true"] {
-  border-color: var(--line);
-  background: #090b10;
-  color: var(--muted);
-  cursor: not-allowed;
+.email-action {
+  border-color: var(--blue);
+  background: var(--blue);
 }
 
 footer {
@@ -372,6 +377,10 @@ footer p {
   }
 
   .filters {
+    justify-content: flex-start;
+  }
+
+  .contact-actions {
     justify-content: flex-start;
   }
 }

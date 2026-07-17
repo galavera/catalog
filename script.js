@@ -1,4 +1,4 @@
-const contactUrl = "";
+const phoneContactUrl = "sms:+12035438803";
 
 const products = [
   {
@@ -126,12 +126,7 @@ const contactLink = document.querySelector("#contactLink");
 let activeFilter = "all";
 
 function messageHref(productName) {
-  if (!contactUrl) {
-    return "#contact";
-  }
-
-  const separator = contactUrl.includes("?") ? "&" : "?";
-  return `${contactUrl}${separator}text=${encodeURIComponent(`Hi, I am interested in ${productName}. Can you send pricing and availability?`)}`;
+  return `${phoneContactUrl}?body=${encodeURIComponent(`Hi, I am interested in ${productName}. Can you send pricing and availability?`)}`;
 }
 
 function renderProducts() {
@@ -171,12 +166,6 @@ filterButtons.forEach((button) => {
 
 searchInput.addEventListener("input", renderProducts);
 
-if (contactUrl) {
-  contactLink.href = contactUrl;
-  contactLink.textContent = "Message me";
-  contactLink.removeAttribute("aria-disabled");
-} else {
-  contactLink.addEventListener("click", (event) => event.preventDefault());
-}
+contactLink.href = `${phoneContactUrl}?body=${encodeURIComponent("Hi, I am interested in your catalog. Can you send pricing and availability?")}`;
 
 renderProducts();
